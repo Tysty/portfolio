@@ -9,42 +9,39 @@ export const projects = [
     tools: "Unity Game Engine, C#",
     role: "Programmer",
     implementations: [
-      "Developed complex and fun enemy pumpkin AI",
-      "Made versatile game manager to seamlessly handle day/night cycle and UI events",
-      "Managed game day/night and quota logic ",
+      "Developed fun enemy pumpkin AI with dynamic states and behaviors",
+      "Architected and developed game manager system to seamlessly handle day/night cycle and UI events",
+      "Handled animations and particle effects for the game",
     ],
     retrospective: (
       <p>
-        The Grim Farmer was a fun project where I explored creating new enemy AI behaviors
-        and managing complex game logic for the day/night cycle and pumpkin quota system.
-        I wanted to make the enemy AI more dynamic instead of simply moving towards the player.
-        Instead I came up with the idea of having the enemy pumpkins jump towards the player and lunging at them when nearby.
-        This made the enemy pumpkins more unpredictable and challenging. I made the script very customizable to allow for quick
-        adjustments and even different enemy types (faster, stronger, etc.).
+        The Grim Farmer was a fun project where I explored creating new enemy AI behaviors and managing more complex gameplay systems, particularly the day/night cycle and pumpkin quota system.
         <br />
         <br />
-        For the game manager, I made the script a singleton and created a versatile event system which allowed any script to
-        subscribe to events and respond accordingly, making the game manager highly flexible and modular.
+        For the enemy AI, I wanted to make the pumpkins feel more dynamic rather than simply moving toward the player. I came up with the idea of having them jump toward the player from a distance and lunge at them when nearby. This made their behavior less predictable and created more challenging encounters. I also made the AI highly customizable, allowing for quick adjustments and the creation of different enemy types, such as faster or stronger pumpkins.
         <br />
         <br />
-        Overall, this project taught me a lot about creating flexible and modular game systems for designers to easily implement
-        and modify gameplay mechanics as well as making it more straightforward for programmers to combine their systems with my own.
+        For the Game Manager, I implemented a singleton architecture and built a flexible event system that allowed other scripts to subscribe to events and respond accordingly. This made it easier to manage the day/night cycle, UI events, and pumpkin quota logic while keeping different gameplay systems modular and loosely coupled.
+        Overall, this project taught me a lot about building flexible and modular game systems that are easy for designers to implement, adjust, and balance. It also reinforced the importance of making systems straightforward for other programmers to integrate with and build upon.
       </p>
     ),
     images: [
+      images.grimfarmertrailer,
       images.grimfarmer2,
       images.grimfarmer3,
       images.grimfarmer4,
     ],
     thumbnail: images.grimfarmer1,
-    link: (<iframe 
-            src="https://itch.io/embed/5060104?border_width=5&amp;bg_color=fb922b&amp;fg_color=ffffff&amp;link_color=000000&amp;border_color=000000"
-            width="560"
-            height="175">
-              <a href="https://rmfandyplayz.itch.io/the-grim-farmer">
-                The Grim Farmer by rmfandyplayz, wesleyhatch, Jeksim, Logan Waller, Mappofu
-              </a>
-          </iframe>),
+    link: (
+      <a
+        className="btn btn-primary"
+        href="https://rmfandyplayz.itch.io/the-grim-farmer"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Play in itch.io
+      </a>
+    ),
   },
   {
     id: "prawnbrawl",
@@ -80,13 +77,9 @@ export const projects = [
     images: [images.prawn1, images.prawn2, images.prawn3],
     thumbnail: images.PrawnThumb,
     link: (
-      <iframe
-        src="https://itch.io/embed/4208303?border_width=2&amp;bg_color=4a5dfe&amp;fg_color=ffffff&amp;border_color=ffffff"
-        width="554"
-        height="169"
-      >
-        <a href="https://mappofu.itch.io/prawn-brawl">Prawn Brawl by Mappofu</a>
-      </iframe>
+      <a className="btn btn-primary" href="https://mappofu.itch.io/prawn-brawl" target="_blank" rel="noopener noreferrer">
+        Play in itch.io
+      </a>
     ),
   },
   {
@@ -118,16 +111,9 @@ export const projects = [
     images: [images.snail1, images.SnailTrailer1, images.SnailTrailer2],
     thumbnail: images.SnailThumb,
     link: (
-      <iframe
-        src="https://itch.io/embed/2989719?bg_color=090a24&amp;fg_color=ffffff"
-        width="552"
-        height="167"
-      >
-        <a href="https://anniedebry.itch.io/snail-space">
-          Snailspace by Annie de Bry, wesleyhatch, LiamHealey, Enoch-Nielsen,
-          Mappofu, Logan Waller
-        </a>
-      </iframe>
+      <a className="btn btn-primary" href="https://anniedebry.itch.io/snail-space" target="_blank" rel="noopener noreferrer">
+        Play in itch.io
+      </a>
     ),
   },
   {
@@ -175,15 +161,9 @@ export const projects = [
     ],
     thumbnail: images.LastRoundTitle,
     link: (
-      <iframe
-        src="https://itch.io/embed/4718210?bg_color=000000&amp;fg_color=ca0000&amp;link_color=888888"
-        width="552"
-        height="167"
-      >
-        <a href="https://cilantro-lime-rice.itch.io/last-round">
-          Last Round by Cilantro Lime Rice, Mappofu, bro748, Clylen, wesleyhatch
-        </a>
-      </iframe>
+      <a className="btn btn-primary" href="https://cilantro-lime-rice.itch.io/last-round" target="_blank" rel="noopener noreferrer">
+        Play in itch.io
+      </a>
     ),
   },
   {
@@ -222,52 +202,9 @@ export const projects = [
     images: [images.molethroughearth2, images.molethroughearth3, images.molethroughearth4],
     thumbnail: images.molethroughearth1,
     link: (
-      <iframe 
-      src="https://itch.io/embed/4980849?bg_color=92ff93&amp;fg_color=532a00&amp;link_color=773300"
-      width="552"
-      height="167">
-        <a href="https://sbm5661.itch.io/moles-through-the-earth">
-        Mole Through The Earth by sbm5661, Fourteendigits, SpaceTuna, Mappofu, Logan Waller
-        </a>
-      </iframe>
-    ),
-  },
-  {
-    id: "dicediviners",
-    title: "Dice Diviners",
-    desc: "A 2d top-down wave fighting game where the player can roll the dice in order to summon new weapons.",
-    dev_time: "1 week",
-    team_size: "1",
-    tools: "Godot Game Engine",
-    role: "Programmer",
-    implementations: [
-      "Player Controls",
-      "Player Weapons",
-      "Random Weapon Dice Roll System",
-      "Enemy AI",
-      "Wave System",
-    ],
-    retrospective: (
-      <p>
-        This game was originally made in 2022 for a game jam, but I remade it in
-        2025. In the remake, I revised many gameplay features that made the game
-        much more fun to play. I utilized object oriented programming and
-        composition to streamline the process of designing weapons and enemies.
-        I am very proud of th result and plan to continue working on this game.
-      </p>
-    ),
-    images: [images.dicediviners],
-    thumbnail: images.dicediviners,
-    link: (
-      <iframe
-        src="https://itch.io/embed/3716331?bg_color=9781ff"
-        width="552"
-        height="167"
-      >
-        <a href="https://mappofu.itch.io/dice-diviners-remake">
-          Dice Diviners Remake by Mappofu
-        </a>
-      </iframe>
+      <a className="btn btn-primary" href="https://sbm5661.itch.io/moles-through-the-earth" target="_blank" rel="noopener noreferrer">
+        Play in itch.io
+      </a>
     ),
   },
   {
@@ -312,11 +249,41 @@ export const projects = [
     images: [images.StickyTrailer, images.sticky1, images.sticky2],
     thumbnail: images.stickyssituation,
     link: (
-      <iframe src="https://itch.io/embed/1156377" width="552" height="167">
-        <a href="https://mappofu.itch.io/stickys-situation">
-          Sticky's Situation by Mappofu
-        </a>
-      </iframe>
+      <a className="btn btn-primary" href="https://mappofu.itch.io/stickys-situation" target="_blank" rel="noopener noreferrer">
+        Play in itch.io
+      </a>
+    ),
+  },
+  {
+    id: "dicediviners",
+    title: "Dice Diviners",
+    desc: "A 2d top-down wave fighting game where the player can roll the dice in order to summon new weapons.",
+    dev_time: "1 week",
+    team_size: "1",
+    tools: "Godot Game Engine",
+    role: "Programmer",
+    implementations: [
+      "Player Controls",
+      "Player Weapons",
+      "Random Weapon Dice Roll System",
+      "Enemy AI",
+      "Wave System",
+    ],
+    retrospective: (
+      <p>
+        This game was originally made in 2022 for a game jam, but I remade it in
+        2025. In the remake, I revised many gameplay features that made the game
+        much more fun to play. I utilized object oriented programming and
+        composition to streamline the process of designing weapons and enemies.
+        I am very proud of th result and plan to continue working on this game.
+      </p>
+    ),
+    images: [images.dicedivinerstrailer, images.dicediviners2, images.dicediviners3],
+    thumbnail: images.dicediviners1,
+    link: (
+      <a className="btn btn-primary" href="https://mappofu.itch.io/dice-diviners-remake" target="_blank" rel="noopener noreferrer">
+        Play in itch.io
+      </a>
     ),
   },
   {
@@ -348,15 +315,9 @@ export const projects = [
     images: [images.BraveTrailer, images.Brave1, images.Brave2, images.Brave3],
     thumbnail: images.BraveThumb,
     link: (
-      <iframe
-        src="https://itch.io/embed/3294556?bg_color=95d9ff"
-        width="552"
-        height="167"
-      >
-        <a href="https://mappofu.itch.io/brave-the-storm">
-          Brave The Storm by Mappofu, macroscope
-        </a>
-      </iframe>
+      <a className="btn btn-primary" href="https://mappofu.itch.io/brave-the-storm" target="_blank" rel="noopener noreferrer">
+        Play in itch.io
+      </a>
     ),
   },
   {
@@ -389,9 +350,9 @@ export const projects = [
     images: [images.FlurryTrailer, images.flurry],
     thumbnail: images.flurry,
     link: (
-      <iframe src="https://itch.io/embed/1247086" width="552" height="167">
-        <a href="https://mappofu.itch.io/flurry">Flurry by Mappofu</a>
-      </iframe>
+      <a className="btn btn-primary" href="https://mappofu.itch.io/flurry" target="_blank" rel="noopener noreferrer">
+        Play in itch.io
+      </a>
     ),
   },
   {
@@ -423,16 +384,9 @@ export const projects = [
     images: [images.BulletHellThumb],
     thumbnail: images.BulletHellThumb,
     link: (
-      <iframe
-        src="https://itch.io/embed/3347686?bg_color=656565&amp;fg_color=fe4545"
-        width="552"
-        height="167"
-      >
-        <a href="https://fourteendigits.itch.io/bullet-hellevator">
-          Bullet Hellevator by Fourteendigits, Logan Waller, natenotavailable,
-          kirble, Enoch-Nielsen, macroscope, omdagoalie, Mappofu, HazardPlay13
-        </a>
-      </iframe>
+      <a className="btn btn-primary" href="https://fourteendigits.itch.io/bullet-hellevator" target="_blank" rel="noopener noreferrer">
+        Play in itch.io
+      </a>
     ),
   },
   {

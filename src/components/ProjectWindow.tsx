@@ -5,20 +5,6 @@ import { projects } from "../projects";
 import { motion } from "motion/react";
 import * as images from "../assets";
 
-const carouselStyle: React.CSSProperties = {
-  width: "100%",
-  height: "750px",
-  overflow: "hidden",
-  paddingLeft: "30px",
-  paddingRight: "30px",
-};
-
-const carouselImageStyle: React.CSSProperties = {
-  width: "100%",
-  height: "735px",
-  objectFit: "cover",
-};
-
 function ProjectWindow() {
   const { id } = useParams();
   const project = projects.find((p) => p.id === id);
@@ -39,9 +25,8 @@ function ProjectWindow() {
         <div className="col-8">
           <div
             id="projectCarousel"
-            className="carousel slide rounded-3"
+            className="carousel slide rounded-3 project-carousel"
             data-bs-interval="false"
-            style={carouselStyle}
           >
             <div className="carousel-inner">
               {project.images.map((image, index) => (
@@ -51,7 +36,6 @@ function ProjectWindow() {
                 >
                   {image.endsWith(".mp4") ? (
                     <video
-                      className="d-block w-100 border border-2 border-white"
                       controls
                       style={{ objectFit: "contain" }}
                     >
@@ -61,9 +45,8 @@ function ProjectWindow() {
                   ) : (
                     <img
                       src={image}
-                      className="d-block w-100 border border-2 border-white"
+                      className="d-block w-100"
                       alt={`${project.title} screenshot ${index + 1}`}
-                      style={carouselImageStyle}
                     />
                   )}
                 </div>
@@ -89,9 +72,7 @@ function ProjectWindow() {
               <img src={images.ArrowLeft} />
               <span className="visually-hidden">Previous</span>
             </motion.button>
-            <p className="center" style={{ fontSize: "30px" }}>
-              {activeIndex + 1}/{project.images.length}
-            </p>
+
             <motion.button
               whileHover={{ scale: 1.2 }}
               whileTap={{ scale: 0.9 }}
@@ -112,8 +93,8 @@ function ProjectWindow() {
             </motion.button>
           </div>
         </div>
-        <div className="col-4">
-          <h1 className="center project-title">{project.title}</h1>
+        <div className="col-4" style={{ paddingRight: "30px" }}>
+          <h1 className="project-title" style={{ paddingLeft: "25px"}}>{project.title}</h1>
           <p className="">{project.desc}</p>
           <ul className="project-p" style={{ listStyleType: "none" }}>
             <li className="">Development Time: {project.dev_time}</li>
@@ -123,11 +104,10 @@ function ProjectWindow() {
           <br />
           <div className="nav-separator" />
           <br />
-          <h1 className="project-title" style={{ paddingLeft: "25px" }}>
+          <h1 className="project-title" style={{ paddingLeft: "25px", fontSize: "40px" }}>
             My Involvement
           </h1>
           <p className="">Role: {project.role}</p>
-          <p className="">Things I did:</p>
           <ul className="project-p" style={{ listStyleType: "none" }}>
             {project.implementations.map((implementation, index) => (
               <li className="" key={index}>

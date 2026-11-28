@@ -17,6 +17,7 @@ export { default as proceduralGen3 } from './ProceduralGeneration3.mp4';
 */
 
 // The Grim Farmer
+export {default as grimfarmertrailer} from './Grim_Farmer_Trailer_Final.mp4'
 export {default as grimfarmer1} from './grimfarmer.png';
 export {default as grimfarmer2} from './grimfarmer2.png';
 export {default as grimfarmer3} from './grimfarmer3.png';
@@ -42,7 +43,10 @@ export { default as molethroughearth3 } from './molethroughearth3.png';
 export { default as molethroughearth4 } from './molethroughearth4.png';
 
 // Dice Diviners
-export { default as dicediviners } from './dicediviners.png';
+export { default as dicediviners1 } from './dicediviners.png';
+export { default as dicediviners2} from './dicediviners2.png';
+export { default as dicediviners3} from './dicediviners3.png';
+export { default as dicedivinerstrailer} from './dicedivinersgameplay.mp4';
 
 // Sticky's Situation
 export { default as stickyssituation } from './stickyssituation.png';

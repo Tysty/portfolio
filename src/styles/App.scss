@@ -220,11 +220,24 @@ li {
     overflow: hidden;
 }
 
+.project-carousel {
+    width: 100%;
+    height: clamp(260px, 55vw, 750px);
+    padding: 0 clamp(12px, 2.5vw, 30px);
 
-.carousel-item img {
+    .carousel-inner,
+    .carousel-item {
+        height: 100%;
+    }
+}
+
+
+.project-carousel .carousel-item img,
+.project-carousel .carousel-item video {
     border-radius: 12px;
-    max-width: 100%;
-    height: auto;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 
@@ -304,11 +317,21 @@ li {
         height: auto !important;
     }
 
+    .project-carousel {
+        height: clamp(220px, 65vw, 500px) !important;
+    }
+
 
     .carousel-item img,
     .carousel-video {
         height: auto !important;
         max-height: 70vh;
+    }
+
+    .project-carousel .carousel-item img,
+    .project-carousel .carousel-item video {
+        height: 100% !important;
+        max-height: none;
     }
 
 
