@@ -16,6 +16,15 @@ export { default as proceduralGen2 } from './ProceduralGeneration.mp4';
 export { default as proceduralGen3 } from './ProceduralGeneration3.mp4';
 */
 
+// In Range
+export { default as InRange1 } from './InRange1.png';
+export { default as InRange2 } from './InRange2.png';
+export { default as InRange3 } from './InRange3.png';
+export { default as InRange4 } from './InRange4.png';
+export { default as InRange5 } from './InRange5.png';
+export { default as InRangeTrailer } from './InRangeTrailer.mp4';
+
+
 // The Grim Farmer
 export {default as grimfarmertrailer} from './Grim_Farmer_Trailer_Final.mp4'
 export {default as grimfarmer1} from './grimfarmer.png';
@@ -29,6 +38,7 @@ export { default as PrawnThumb } from './PrawnBrawl.png';
 export { default as prawn1 } from './prawn1.png';
 export { default as prawn2 } from './prawn2.png';
 export { default as prawn3 } from './prawn3.png';
+export { default as prawn4} from './prawn4.png'
 
 // Snail Space
 export { default as SnailThumb } from './snailspace.png';

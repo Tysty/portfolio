@@ -1,6 +1,52 @@
 import * as images from "./assets";
 export const projects = [
   {
+    id: "inrange",
+    title: "In Range",
+    desc: "A diabetes educational 3d isometric hack and slash game where you must fight robots and eat food to heal while maintaining your glucose levels with insulin.",
+    dev_time: "3 months",
+    team_size: "8",
+    tools: "Unity Game Engine, C#",
+    role: "Programmer",
+    implementations: [
+      "Player Movement",
+      "Player Combat",
+      "Enemy AI with multiple states and context based steering",
+    ],
+    retrospective: (
+      <p>
+        In Range was a project that I worked on for my alternative games class where we were assigned to create a game with an alternative purpose other than entertainment. The team decided on a game about type 1 diabetes and how to manage it because one of our members had the condition and could help interpret the gameplay mechanics.
+        <br />
+        <br />
+        My main role was to implement the player movement and combat mechanics. The team worked in 2-week agile sprints with regular stand-ups and retrospectives. When coding, I constantly had to consider accessibility and configuration because it would be handed over to the level/game designers for further development and tuning.
+        <br />
+        <br />
+        When handling the enemy AI, we encountered a challenge where we wanted to make the levels to be procedurally generated which would not work well with unity's navmesh. I fixed this by using a technique called "context-based steering" which makes the enemy pick the best possible direction based on their environment and the player's position. Although the procedurally generated levels never got implemented, coding the states and pathfinding logic gave me more control over how the enemies behave than using a simple unity navmesh.
+        <br />
+        <br />
+        Overall, this project taught me a lot about working in a team environment over a long period and how to implement mechanics that are easy for designers to use and tune. It also taught me what goes into implementing dynamic AI that can adapt to different environments and situations.
+      </p>
+    ),
+    images: [
+      images.InRangeTrailer,
+      images.InRange2,
+      images.InRange3,
+      images.InRange4,
+      images.InRange5,
+    ],
+    thumbnail: images.InRange1,
+    link: (
+      <a
+        className="btn btn-primary"
+        href="https://spacetuna.itch.io/in-range"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Play in itch.io
+      </a>
+    ),
+  },
+  {
     id: "grimfarmer",
     title: "The Grim Farmer",
     desc: "A game where you plant monster pumpkins during the day and slay them to harvest at night. Meet the quota of pumpkins before it's too late.",
@@ -60,21 +106,28 @@ export const projects = [
     ],
     retrospective: (
       <p>
-        I haven't made a solo game in a while, but I still wanted to challenge
-        myself. I decided to make a multiplayer game because I enjoyed playing
-        games with my friends and I wanted to create a game that gave that same
-        experience. I was able to implement the core mechanics within the first
-        few days, and spent the rest of the time playtesting and polishing the
-        game.
+        I hadn’t made a solo game in a while, but I wanted to challenge myself with something new.
+        I decided to create a multiplayer game because I enjoy playing games with friends and 
+        wanted to recreate that same experience for others. I implemented the core mechanics 
+        within the first few days, which allowed me to spend the rest of my time playtesting and 
+        polishing the game.
         <br />
-        <br />I would say that I had the most fun making this game out of all
-        the games I've made so far. At the game showcase, I played my game with
-        my friends and also strangers which showed me how much value my game had
-        in bringing people together and forming new relationships through a fun,
-        engaging experience.
+        <br />
+        Out of all the games I’ve made so far, this was the most challenging experience because I 
+        got to immerse myself in every aspect of game development, from storytelling, art production, 
+        programming to producing. Taking on these different roles gave me a deeper appreciation for 
+        the challenges involved in each. It wasn’t about having complete control over every aspect, 
+        but I was able to gain an experience in wearing multiple hats in order to make a great game. 
+        It was overwhelming sometimes but rewarding in the end.
+        <br />
+        <br />
+        At the game showcase, I got to see friends and strangers play my game together. It showed me 
+        that a game can be more than just fun, I saw my game bringing people together, friends, family, 
+        and even complete strangers in a shared and immersive experience. This was one of the most rewarding 
+        parts of this project for me.
       </p>
     ),
-    images: [images.prawn1, images.prawn2, images.prawn3],
+    images: [images.prawn1, images.prawn2, images.prawn4, images.prawn3],
     thumbnail: images.PrawnThumb,
     link: (
       <a className="btn btn-primary" href="https://mappofu.itch.io/prawn-brawl" target="_blank" rel="noopener noreferrer">
